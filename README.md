@@ -1,4 +1,4 @@
-https://dev.to/mishmanners/how-to-enable-github-actions-on-your-profile-readme-for-a-contribution-graph-4l66
+ [![MasterHead](https://www.kali.org/wallpapers/images/2023/kali-red-sticker.jpg)
 <h1 align="center">Hi 👋, I'm Mr.Anderson</h1>
 <h3 align="center">A Python coder and cybersecurity student from Türkiye</h3>
 
@@ -18,3 +18,9 @@ https://dev.to/mishmanners/how-to-enable-github-actions-on-your-profile-readme-f
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=tavsanitakipet&show_icons=true&locale=en" alt="tavsanitakipet" /></p>
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=tavsanitakipet&" alt="tavsanitakipet" /></p>
+
+<!-- Snake Game Repo View -->
+
+<div align="center">
+  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+</div>
